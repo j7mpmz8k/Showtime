@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Showtime!!! - Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"> <!-- load outfit font -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"> <!-- load material symbols icons -->
+    <link rel="stylesheet" href="style.css">
+    <script src="api.js" defer></script>
+    <script src="navigation.js" defer></script>
+    <script src="index.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="section-title">Showtime Movie Database</h1>
+        
+        <div id="search-div">
+            <input id="search-text" type="text" placeholder="Search for movies, TV shows, people..." />
+            <select id="search-mode">
+                <option value="all">All</option>
+                <option value="movies">Movies</option>
+                <option value="tv">Television</option>
+                <option value="people">People</option>
+            </select>
+            <button id="search-button">Search</button>
+        </div>
+
+        <div class="section-container" id="movie-section">
+            <h2 class="section-title" id="movie-title">Popular Movies</h2>
+            <div class="media-row" id="movie-row"></div>
+        </div>
+
+        <div class="section-container" id="tv-section">
+            <h2 class="section-title" id="tv-title">Popular TV Shows</h2>
+            <div class="media-row" id="tv-row"></div>
+        </div>
+
+        <div class="section-container" id="people-section">
+            <h2 class="section-title" id="people-title">Popular People</h2>
+            <div class="media-row" id="people-row"></div>
+        </div>
+    </div>
+</body>
+
+</html>

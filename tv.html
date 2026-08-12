@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Showtime!!! - Discover TV Shows</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet"> <!-- load outfit font -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"> <!-- load material symbols icons -->
+    <link rel="stylesheet" href="style.css">
+    <script src="api.js" defer></script>
+    <script src="navigation.js" defer></script>
+    <script src="tv.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="section-title" id="tv-title">Television</h1>
+
+        <!-- ID Finder Tool -->
+        <div id="find-div">
+            <div>Find Series by ID:<input id="id-text" type="text" /></div>
+            <div id="button-div"><a class="find-button" id="find-button" href="series.html">Find</a></div>
+        </div>
+
+        <!-- Keyword Search Bar -->
+        <div id="search-div">
+            <input id="search-text" type="text" placeholder="Search TV shows..." />
+            <button id="search-button">Search</button>
+        </div>
+
+        <!-- Card Grid -->
+        <div class="media-row" id="tv-row"></div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+            <button id="prev-btn" class="page-btn" disabled>Previous</button>
+            <span id="page-indicator">Page 1 of 1</span>
+            <button id="next-btn" class="page-btn">Next</button>
+        </div>
+    </div>
+</body>
+
+</html>
